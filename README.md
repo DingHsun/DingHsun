@@ -3,7 +3,7 @@
 👯 使用C++之Onnxruntime部屬Yolo, PaddleOCR, Pytorch自建立神經網路等。
 
 ​​![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=DingHsun&include_all_commits=true&theme=buefy)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DingHsun&layout=compact)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DingHsun&layout=compact&hide=jupyter%20notebook)
 
 <!--
 **DingHsun/DingHsun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
